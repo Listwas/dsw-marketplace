@@ -9,4 +9,4 @@ The API listens on port 5220 in the README setup. Vite uses `http://localhost:51
 
 `/api/products` exposes the catalog and authenticated listing changes. `/api/users` has registration, login, and profile endpoints. Listing edits and deletion check ownership. Cart data lives in browser storage, and the checkout confirmation does not create an order on the server.
 
-Run `dotnet build` in `BackendMarketplace/` and `npm run build` in `frontend-marketplace/`. Keep local database credentials, signing keys, and installed tools out of Git. The EF tool installation in the README is a one-time step per checkout.
+Run `dotnet build` in `BackendMarketplace/` and `npm run build` in `frontend-marketplace/`. Set `ConnectionStrings__DefaultConnection` and `Jwt__Key` in the API process environment as shown in the [README](../README.md). Use a signing key of at least 32 bytes. Keep local database credentials, signing keys, and installed tools out of Git. The EF tool installation in the README is a one-time step per checkout.

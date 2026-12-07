@@ -1,0 +1,29 @@
+# .NET build outputs and local tools
+[Bb]in/
+[Oo]bj/
+.tools/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Local ASP.NET Core settings and credentials
+appsettings.Local.json
+appsettings.*.local.json
+
+# Frontend dependencies and build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Local configuration and operating system files
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
